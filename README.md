@@ -11,4 +11,4 @@ note under each part for those who were not in the room.
 
 Published with GitHub Pages from the `main` branch (root folder).
 
-Silhouette and contour lines of the Weisshorn drawn by Damien Malherbe · swissALTI3D © swisstopo
+swissALTI3D © swisstopo
