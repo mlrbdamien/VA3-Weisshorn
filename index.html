@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Weisshorn · Vision alignment 3</title>
+  <meta name="description" content="Vision alignment 3 of the Weisshorn phablet, 4 December 2026: from mockups to working apps with data that stays.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+  <a class="skip" href="#evening">Go to Sam’s evening</a>
+
+  <header class="bar">
+    <div class="wrap bar__in">
+      <a class="bar__brand" href="#top">
+        <img src="assets/img/mountain-mark.png" width="320" height="205" alt="">
+        Weisshorn <span>Vision alignment 3</span>
+      </a>
+      <nav class="bar__nav" aria-label="Sections">
+        <a href="#evening">The evening</a>
+        <a href="#look">In one look</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+      <a class="bar__pdf" href="assets/Weisshorn-VA3-annotated.pdf" download>PDF</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero__in">
+        <img class="hero__mark" src="assets/img/mountain.png" width="900" height="577" alt="The Weisshorn mountain, mark of our logo">
+        <p class="hero__eyebrow">64-21 Intercultural Project · Vision alignment 3</p>
+        <h1>Weisshorn</h1>
+        <p class="hero__tag">From mockups to working apps with data that stays.</p>
+        <p class="hero__meta">Presented on 4 December 2026 at the HES-SO in Sierre. This page takes you through the meeting as we presented it, with a short note under each part.</p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="#evening">Follow Sam’s evening</a>
+          <a class="btn btn--line" href="assets/Weisshorn-VA3-annotated.pdf" download>Download the annotated PDF <small>13 pages, 3.7 MB</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <div class="wrap agenda">
+        <div>
+          <p class="eyebrow">Agenda</p>
+          <h2 class="title">Sam’s Friday evening</h2>
+          <p class="lede">Two things, in thirty minutes.</p>
+          <ol class="agenda__list">
+            <li class="agenda__row"><span class="agenda__num">01</span><span class="agenda__name">Each app</span><span class="agenda__what">Look at what each app can do today</span></li>
+            <li class="agenda__row"><span class="agenda__num" aria-hidden="true"></span><span class="agenda__name">Saved</span><span class="agenda__what">See that Sam’s data stays when he closes the phablet</span></li>
+            <li class="agenda__row"><span class="agenda__num">02</span><span class="agenda__name">Discuss</span><span class="agenda__what">Validate what Sam gets by 18 December</span></li>
+            <li class="agenda__row"><span class="agenda__num">03</span><span class="agenda__name">Close</span><span class="agenda__what">Summarize the key outcomes of the discussion</span></li>
+          </ol>
+        </div>
+        <div class="note"><span class="note__label">In short</span><p>The meeting had one subject, in two parts: what each app can do today, and the proof that Sam’s data is saved. The discussion and the close followed.</p></div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="sam">
+      <div class="wrap">
+        <p class="eyebrow">Our user</p>
+        <h2 class="title">Sam’s Friday evening</h2>
+        <div class="sam">
+          <div>
+            <p class="sam__who">Sam · student at the HES-SO in Sierre</p>
+            <p class="sam__big">Classes are over.</p>
+            <p class="sam__plan">Tonight: a chess night with friends in Sion.</p>
+          </div>
+          <img class="sam__photo" src="assets/img/sam.jpg" width="440" height="440" alt="Photo of Sam, our persona">
+        </div>
+        <div class="track"><img src="assets/img/train.webp" width="1800" height="162" alt="Train leaving Sierre"></div>
+        <div class="note sam-note"><span class="note__label">In short</span><p>Sam is our user. The whole meeting follows his Friday evening, from the school in Sierre to a chess night in Sion. Each stop of the evening is one app.</p></div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="evening">
+      <div class="wrap">
+        <div class="evening__head">
+          <div>
+            <p class="eyebrow">The evening</p>
+            <h2 class="title">Six stops, one app at each</h2>
+          </div>
+          <p class="evening__hint">Choose a stop. On the left the mockup, on the right the app as it is coded today.</p>
+        </div>
+
+        <div class="rail" role="tablist" aria-label="Stops of Sam’s evening">
+        <button class="rail__stop" role="tab" id="tab-home" aria-controls="home" aria-selected="false" data-name="Home">
+          <span class="rail__icon"><img src="assets/img/icon-home.png" alt="" width="192" height="192"></span>
+          Home
+        </button>
+        <button class="rail__stop" role="tab" id="tab-contacts" aria-controls="contacts" aria-selected="false" data-name="Contacts">
+          <span class="rail__icon"><img src="assets/img/icon-contacts.png" alt="" width="192" height="192"></span>
+          Contacts
+        </button>
+        <button class="rail__stop" role="tab" id="tab-cheers" aria-controls="cheers" aria-selected="false" data-name="Cheers">
+          <span class="rail__icon"><img src="assets/img/icon-cheers.png" alt="" width="192" height="192"></span>
+          Cheers
+        </button>
+        <button class="rail__stop" role="tab" id="tab-chess" aria-controls="chess" aria-selected="false" data-name="Chess">
+          <span class="rail__icon"><img src="assets/img/icon-chess.png" alt="" width="192" height="192"></span>
+          Chess
+        </button>
+        <button class="rail__stop" role="tab" id="tab-gallery" aria-controls="gallery" aria-selected="false" data-name="Gallery">
+          <span class="rail__icon"><img src="assets/img/icon-gallery.png" alt="" width="192" height="192"></span>
+          Gallery
+        </button>
+        <button class="rail__stop" role="tab" id="tab-ebanking" aria-controls="ebanking" aria-selected="false" data-name="E-Banking">
+          <span class="rail__icon"><img src="assets/img/icon-ebanking.png" alt="" width="192" height="192"></span>
+          E-Banking
+        </button>
+        </div>
+
+      <article class="stop" id="home" role="tabpanel" aria-labelledby="tab-home">
+        <header class="stop__head">
+          <div>
+            <p class="stop__place">HES-SO, Sierre</p>
+            <h3 class="stop__title">Sam opens his Weisshorn</h3>
+          </div>
+          <img class="stop__icon" src="assets/img/icon-home.png" width="192" height="192" alt="Home app icon">
+        </header>
+        <div class="stop__body">
+          <div class="stage">
+            <figure class="shot shot--mock">
+              <figcaption class="pill"><b>06.11</b><span aria-hidden="true">·</span>Mockup</figcaption>
+              <img src="assets/img/mockup-home.webp" loading="lazy" alt="Home mockup shown on 06.11">
+            </figure>
+            <svg class="stage__arrow" viewBox="0 0 56 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h53M47 2l7 6-7 6"/></svg>
+            <figure class="shot shot--coded">
+              <figcaption class="pill pill--coded"><b>04.12</b><span aria-hidden="true">·</span>Coded</figcaption>
+              <img class="is-window" src="assets/img/coded-home.webp" width="640" height="1260" loading="lazy" alt="The coded home screen of the Weisshorn phablet, with its five apps">
+            </figure>
+          </div>
+          <div>
+            <div class="can">
+              <h4>Today, Sam can</h4>
+              <ul>
+                <li>See the time, the network and the battery level</li>
+                <li>See his apps and open each one with a click</li>
+              </ul>
+            </div>
+            <div class="note"><span class="note__label">In short</span><p>The evening starts on the home screen. On 6 November it was a mockup. Today it is coded: the status bar shows the time, the network and the battery level, and every app opens from here with one click.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop" id="contacts" role="tabpanel" aria-labelledby="tab-contacts">
+        <header class="stop__head">
+          <div>
+            <p class="stop__place">Train Sierre → Sion</p>
+            <h3 class="stop__title">Sam adds his new friend to his contact list</h3>
+          </div>
+          <img class="stop__icon" src="assets/img/icon-contacts.png" width="192" height="192" alt="Contacts app icon">
+        </header>
+        <div class="stop__body">
+          <div class="stage">
+            <figure class="shot shot--mock">
+              <figcaption class="pill"><b>06.11</b><span aria-hidden="true">·</span>Mockup</figcaption>
+              <img src="assets/img/mockup-contacts.webp" loading="lazy" alt="Contacts mockup shown on 06.11">
+            </figure>
+            <svg class="stage__arrow" viewBox="0 0 56 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h53M47 2l7 6-7 6"/></svg>
+            <figure class="shot shot--coded">
+              <figcaption class="pill pill--coded"><b>04.12</b><span aria-hidden="true">·</span>Coded</figcaption>
+              <video controls muted playsinline preload="metadata" poster="assets/img/poster-contacts.jpg" aria-label="Screen recording of the Contacts app, coded, 4 December">
+                <source src="assets/video/contacts.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div>
+            <div class="can">
+              <h4>Today, Sam can</h4>
+              <ul>
+                <li>Browse his contacts</li>
+                <li>Create and delete a contact</li>
+              </ul>
+            </div>
+            <div class="tiles">
+              <div class="tile bg-contacts"><span>Data that stays</span><b>Contacts and their details</b></div>
+              <div class="tile bg-contacts"><span>By 18 December</span><b>Groups, contact photo, edit a contact</b></div>
+            </div>
+            <div class="note"><span class="note__label">In short</span><p>On the train, Sam opens Contacts and sees his list. In the video he adds a new friend with a name, a phone number, an email and an address, and the list grows from six to seven contacts. He then deletes a contact: the app asks him to confirm first.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop" id="cheers" role="tabpanel" aria-labelledby="tab-cheers">
+        <header class="stop__head">
+          <div>
+            <p class="stop__place">Sion station</p>
+            <h3 class="stop__title">Sam chooses with his friend where to meet</h3>
+          </div>
+          <img class="stop__icon" src="assets/img/icon-cheers.png" width="192" height="192" alt="Cheers app icon">
+        </header>
+        <div class="stop__body">
+          <div class="stage">
+            <figure class="shot shot--mock">
+              <figcaption class="pill"><b>20.11</b><span aria-hidden="true">·</span>Mockup</figcaption>
+              <img src="assets/img/mockup-cheers.webp" loading="lazy" alt="Cheers mockup shown on 20.11">
+            </figure>
+            <svg class="stage__arrow" viewBox="0 0 56 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h53M47 2l7 6-7 6"/></svg>
+            <figure class="shot shot--coded">
+              <figcaption class="pill pill--coded"><b>04.12</b><span aria-hidden="true">·</span>Coded</figcaption>
+              <video controls muted playsinline preload="metadata" poster="assets/img/poster-cheers.jpg" aria-label="Screen recording of the Cheers app, coded, 4 December">
+                <source src="assets/video/cheers.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div>
+            <div class="can">
+              <h4>Today, Sam can</h4>
+              <ul>
+                <li>Find the bars of a city</li>
+                <li>Open a bar’s page</li>
+              </ul>
+            </div>
+            <div class="tiles">
+              <div class="tile bg-cheers"><span>Data that stays</span><b>Bars and their reviews</b></div>
+              <div class="tile bg-cheers"><span>By 18 December</span><b>Sharing, finished interface</b></div>
+            </div>
+            <div class="note"><span class="note__label">In short</span><p>Sam picks a city: Sion, Sierre or Martigny. Cheers lists the bars of that city, closest first, each with a rating and a distance. He opens a bar’s page and reads the reviews.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop" id="chess" role="tabpanel" aria-labelledby="tab-chess">
+        <header class="stop__head">
+          <div>
+            <p class="stop__place">Place de la Planta</p>
+            <h3 class="stop__title">Sam and his friend play chess</h3>
+          </div>
+          <img class="stop__icon" src="assets/img/icon-chess.png" width="192" height="192" alt="Chess app icon">
+        </header>
+        <div class="stop__body">
+          <div class="stage">
+            <figure class="shot shot--mock">
+              <figcaption class="pill"><b>20.11</b><span aria-hidden="true">·</span>Mockup</figcaption>
+              <img src="assets/img/mockup-chess.webp" loading="lazy" alt="Chess mockup shown on 20.11">
+            </figure>
+            <svg class="stage__arrow" viewBox="0 0 56 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h53M47 2l7 6-7 6"/></svg>
+            <figure class="shot shot--coded">
+              <figcaption class="pill pill--coded"><b>04.12</b><span aria-hidden="true">·</span>Coded</figcaption>
+              <video controls muted playsinline preload="metadata" poster="assets/img/poster-chess.jpg" aria-label="Screen recording of the Chess app, coded, 4 December">
+                <source src="assets/video/chess.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div>
+            <div class="can">
+              <h4>Today, Sam can</h4>
+              <ul>
+                <li>Start a game</li>
+                <li>Load a board</li>
+                <li>Load puzzles</li>
+                <li>Navigate between screens</li>
+              </ul>
+            </div>
+            <div class="tiles">
+              <div class="tile bg-chess"><span>Data that stays</span><b>Boards and puzzles</b></div>
+              <div class="tile bg-chess"><span>By 18 December</span><b>Game rules, move and piece checks, puzzle validation</b></div>
+            </div>
+            <div class="note"><span class="note__label">In short</span><p>Sam opens Chess from the home screen and starts a game: the board appears with all its pieces. In the Problems screen he loads two puzzles, Back rank mate and Scholar’s mate. The rules of the game come next, by 18 December.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop" id="gallery" role="tabpanel" aria-labelledby="tab-gallery">
+        <header class="stop__head">
+          <div>
+            <p class="stop__place">Sion</p>
+            <h3 class="stop__title">Sam browses the photos from their evening</h3>
+          </div>
+          <img class="stop__icon" src="assets/img/icon-gallery.png" width="192" height="192" alt="Gallery app icon">
+        </header>
+        <div class="stop__body">
+          <div class="stage">
+            <figure class="shot shot--mock">
+              <figcaption class="pill"><b>06.11</b><span aria-hidden="true">·</span>Mockup</figcaption>
+              <img src="assets/img/mockup-gallery.webp" loading="lazy" alt="Gallery mockup shown on 06.11">
+            </figure>
+            <svg class="stage__arrow" viewBox="0 0 56 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h53M47 2l7 6-7 6"/></svg>
+            <figure class="shot shot--coded">
+              <figcaption class="pill pill--coded"><b>04.12</b><span aria-hidden="true">·</span>Coded</figcaption>
+              <video controls muted playsinline preload="metadata" poster="assets/img/poster-gallery.jpg" aria-label="Screen recording of the Gallery app, coded, 4 December">
+                <source src="assets/video/gallery.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div>
+            <div class="can">
+              <h4>Today, Sam can</h4>
+              <ul>
+                <li>Open the Gallery</li>
+                <li>See his photos</li>
+                <li>Click a photo to enlarge it</li>
+              </ul>
+            </div>
+            <div class="tiles">
+              <div class="tile bg-gallery"><span>Data that stays</span><b>His photos</b></div>
+              <div class="tile bg-gallery"><span>By 18 December</span><b>Finished interface, filters and albums</b></div>
+            </div>
+            <div class="note"><span class="note__label">In short</span><p>Sam opens the Gallery and sees all his photos in a grid. One click, and the photo opens in big. He closes it and goes back to the grid. His photos stay: when he closes the phablet, they are still there.</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="stop" id="ebanking" role="tabpanel" aria-labelledby="tab-ebanking">
+        <header class="stop__head">
+          <div>
+            <p class="stop__place">A café on the Grand-Pont</p>
+            <h3 class="stop__title">Sam pays the bill</h3>
+          </div>
+          <img class="stop__icon" src="assets/img/icon-ebanking.png" width="192" height="192" alt="E-Banking app icon">
+        </header>
+        <div class="stop__body">
+          <div class="stage">
+            <figure class="shot shot--mock">
+              <figcaption class="pill"><b>20.11</b><span aria-hidden="true">·</span>Mockup</figcaption>
+              <img src="assets/img/mockup-ebanking.webp" loading="lazy" alt="E-Banking mockup shown on 20.11">
+            </figure>
+            <svg class="stage__arrow" viewBox="0 0 56 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 8h53M47 2l7 6-7 6"/></svg>
+            <figure class="shot shot--coded">
+              <figcaption class="pill pill--coded"><b>04.12</b><span aria-hidden="true">·</span>Coded</figcaption>
+              <video controls muted playsinline preload="metadata" poster="assets/img/poster-ebanking.jpg" aria-label="Screen recording of the E-Banking app, coded, 4 December">
+                <source src="assets/video/ebanking.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div>
+            <div class="can">
+              <h4>Today, Sam can</h4>
+              <ul>
+                <li>Log in to the app</li>
+                <li>See the exchange from CHF to EUR</li>
+                <li>Create and edit a budget</li>
+              </ul>
+            </div>
+            <div class="tiles">
+              <div class="tile bg-ebanking"><span>Data that stays</span><b>Created budgets and their changes</b></div>
+              <div class="tile bg-ebanking"><span>By 18 December</span><b>Cancel a budget, dynamic history</b></div>
+            </div>
+            <div class="note"><span class="note__label">In short</span><p>Sam logs in and sees his account and its balances. He enters an amount in CHF and sees it converted to EUR. He then edits a budget and creates a new one, which appears in his list of budgets.</p></div>
+          </div>
+        </div>
+      </article>
+
+        <div class="pager">
+          <button type="button" data-go="prev"><span>Previous: </span><b></b></button>
+          <button type="button" data-go="next"><span>Next: </span><b></b></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="look">
+      <div class="wrap">
+        <p class="eyebrow">In one look</p>
+        <h2 class="title">What you saw today</h2>
+        <div class="bento">
+          <div class="bento__main bg-aurore">
+            <b>Data that stays</b>
+            <p>Close the phablet. Open it again. Everything is still there.</p>
+          </div>
+        <a class="bento__app bg-home" href="#home" data-stop="home">
+          <img src="assets/img/icon-home.png" width="192" height="192" alt="">
+          <span>Home</span>
+          <b>Home screen, apps and status bar</b>
+        </a>
+        <a class="bento__app bg-contacts" href="#contacts" data-stop="contacts">
+          <img src="assets/img/icon-contacts.png" width="192" height="192" alt="">
+          <span>Contacts</span>
+          <b>Browse, create and delete contacts</b>
+        </a>
+        <a class="bento__app bg-cheers" href="#cheers" data-stop="cheers">
+          <img src="assets/img/icon-cheers.png" width="192" height="192" alt="">
+          <span>Cheers</span>
+          <b>Find a city’s bars, open a bar’s page</b>
+        </a>
+        <a class="bento__app bg-chess" href="#chess" data-stop="chess">
+          <img src="assets/img/icon-chess.png" width="192" height="192" alt="">
+          <span>Chess</span>
+          <b>Start a game, load boards and puzzles</b>
+        </a>
+        <a class="bento__app bg-gallery" href="#gallery" data-stop="gallery">
+          <img src="assets/img/icon-gallery.png" width="192" height="192" alt="">
+          <span>Gallery</span>
+          <b>Photo grid, enlarge and close a photo</b>
+        </a>
+        <a class="bento__app bg-ebanking" href="#ebanking" data-stop="ebanking">
+          <img src="assets/img/icon-ebanking.png" width="192" height="192" alt="">
+          <span>E-Banking</span>
+          <b>Log in, currency exchange, budgets</b>
+        </a>
+        </div>
+        <div class="note look-note"><span class="note__label">In short</span><p>Six apps, coded and working today: the home screen, Contacts, Cheers, Chess, the Gallery and E-Banking. And the most important point of the meeting: Sam’s data stays. He closes the phablet, he opens it again, and everything is still there.</p></div>
+      </div>
+    </section>
+
+    <section class="section turn" id="turn">
+      <div class="wrap">
+        <img class="turn__mark" src="assets/img/mountain.png" width="900" height="577" alt="">
+        <p class="eyebrow">Your turn</p>
+        <h2>Your feedback</h2>
+        <p class="turn__q">What do you think? What is missing before 18 December?</p>
+        <div class="note note--dark"><span class="note__label">In short</span><p>We asked this question to the stakeholders in the room. If you were not with us, it is open to you too: you can answer the email that brought you here.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="roadmap">
+      <div class="wrap">
+        <h2 class="visually-hidden">Roadmap: the ascent of the Weisshorn</h2>
+        <div class="roadmap__card">
+          <img src="assets/img/roadmap.jpg" width="1800" height="900" loading="lazy" alt="Roadmap drawn as the ascent of the Weisshorn: start, mockups on 06.11, home and navigation on 20.11, today 04.12 with features and saved data, next meeting on 18.12, release on 06.01">
+          <button class="hotspot" data-step="start" aria-pressed="false" style="left:35.8%;top:96.8%" aria-label="Start"></button>
+          <button class="hotspot" data-step="va1" aria-pressed="false" style="left:39.9%;top:84.5%" aria-label="06.11 · Mockups"></button>
+          <button class="hotspot" data-step="va2" aria-pressed="false" style="left:43.0%;top:68.5%" aria-label="20.11 · Home and navigation"></button>
+          <button class="hotspot" data-step="today" aria-pressed="false" style="left:51.1%;top:51.0%" aria-label="Today, 04.12 · Features and saved data"></button>
+          <button class="hotspot" data-step="next" aria-pressed="false" style="left:57.9%;top:38.6%" aria-label="Next, 18.12 · Vision alignment 4"></button>
+          <button class="hotspot" data-step="release" aria-pressed="false" style="left:63.1%;top:26.1%" aria-label="06.01 · Release"></button>
+        </div>
+        <div class="steps" aria-label="Steps of the roadmap">
+        <button class="step" data-step="start" aria-pressed="false" data-title="Start" data-text="The beginning of the project and of the route."><b>Start</b></button>
+        <button class="step" data-step="va1" aria-pressed="false" data-title="06.11 · Mockups" data-text="Vision alignment 1. We showed the mockups of the phablet and of its apps."><b>06.11</b> Mockups</button>
+        <button class="step" data-step="va2" aria-pressed="false" data-title="20.11 · Home and navigation" data-text="Vision alignment 2. The home screen was coded and each app opened from it."><b>20.11</b> Home and navigation</button>
+        <button class="step step--today" data-step="today" aria-pressed="false" data-title="Today, 04.12 · Features and saved data" data-text="Vision alignment 3. Each app has working features and keeps its data when the phablet is closed."><b>Today</b> 04.12</button>
+        <button class="step step--next" data-step="next" aria-pressed="false" data-title="Next, 18.12 · Vision alignment 4" data-text="The release candidate, shown in a live demo."><b>Next</b> 18.12</button>
+        <button class="step" data-step="release" aria-pressed="false" data-title="06.01 · Release" data-text="The summit of the route: the release of Weisshorn."><b>06.01</b> Release</button>
+        </div>
+        <div class="roadmap__detail" aria-live="polite">
+          <h3 id="step-title">Today, 04.12 · Features and saved data</h3>
+          <p id="step-text">Vision alignment 3. Each app has working features and keeps its data when the phablet is closed.</p>
+        </div>
+        <div class="note"><span class="note__label">In short</span><p>The roadmap is the ascent of the Weisshorn. The route up to today is done: mockups, then home and navigation, now features and saved data. Next stop: vision alignment 4 on 18 December, with the release candidate in a live demo. The release is on 6 January.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="closing">
+    <div class="wrap">
+      <p class="closing__logo">
+        <img src="assets/img/mountain-mark.png" width="320" height="205" alt="">
+        <img src="assets/img/wordmark.png" width="685" height="123" alt="Weisshorn">
+      </p>
+      <p class="closing__thanks">Thank you</p>
+      <ul class="closing__team"><li>Alexandre</li><li>Alix</li><li>Alvine</li><li>Colette</li><li>Damien</li></ul>
+      <p class="closing__pdf"><a class="btn btn--line" href="assets/Weisshorn-VA3-annotated.pdf" download>Download the annotated PDF <small>13 pages, 3.7 MB</small></a></p>
+      <p class="closing__credit">Silhouette and contour lines of the Weisshorn drawn by Damien Malherbe · swissALTI3D © swisstopo<br>64-21 Intercultural Project</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
